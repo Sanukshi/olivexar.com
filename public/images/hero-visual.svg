@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" font-family="Inter,Arial,sans-serif">
+<defs>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1d1d"/><stop offset="1" stop-color="#111"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6A13" stop-opacity=".45"/><stop offset="1" stop-color="#FF6A13" stop-opacity="0"/></linearGradient>
+<radialGradient id="node" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6A13" stop-opacity=".5"/><stop offset="1" stop-color="#FF6A13" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="558" height="458" rx="22" fill="url(#win)" stroke="#fff" stroke-opacity=".12"/>
+<path d="M23 1H537A22 22 0 0 1 559 23V44H1V23A22 22 0 0 1 23 1Z" fill="#232323"/>
+<circle cx="24" cy="23" r="5" fill="#fff" fill-opacity=".18"/><circle cx="42" cy="23" r="5" fill="#fff" fill-opacity=".18"/><circle cx="60" cy="23" r="5" fill="#FF6A13"/>
+<rect x="200" y="13" width="160" height="20" rx="10" fill="#fff" fill-opacity=".06"/><text x="280" y="27" font-size="10" fill="#fff" fill-opacity=".55" text-anchor="middle">app.olivexar.com</text>
+<!-- sidebar -->
+<rect x="1" y="44" width="110" height="415" fill="#151515"/>
+<circle cx="26" cy="72" r="9" fill="#FF6A13"/><text x="42" y="76" font-size="11" font-weight="700" fill="#fff">Olivexar</text>
+<g font-size="10" fill="#fff" fill-opacity=".6"><rect x="12" y="98" width="88" height="24" rx="8" fill="#FF6A13" fill-opacity=".15"/><text x="24" y="114" fill="#FF8A45" fill-opacity="1">Overview</text><text x="24" y="146">Agents</text><text x="24" y="174">Configs</text><text x="24" y="202">Deployments</text><text x="24" y="230">Executions</text><text x="24" y="258">Activity log</text></g>
+<!-- KPIs -->
+<g>
+<rect x="128" y="62" width="128" height="66" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/><text x="142" y="84" font-size="9" fill="#fff" fill-opacity=".55">Active agents</text><text x="142" y="112" font-size="24" font-weight="800" fill="#fff">24</text>
+<rect x="268" y="62" width="128" height="66" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/><text x="282" y="84" font-size="9" fill="#fff" fill-opacity=".55">Executions</text><text x="282" y="112" font-size="24" font-weight="800" fill="#FF6A13">3,482</text>
+<rect x="408" y="62" width="134" height="66" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/><text x="422" y="84" font-size="9" fill="#fff" fill-opacity=".55">Deployments</text><text x="422" y="112" font-size="24" font-weight="800" fill="#fff">11</text>
+</g>
+<!-- chart -->
+<rect x="128" y="142" width="250" height="160" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
+<text x="142" y="164" font-size="10" font-weight="600" fill="#fff">Executions · 7 days</text>
+<g stroke="#fff" stroke-opacity=".06"><path d="M142 200H364M142 230H364M142 260H364"/></g>
+<path d="M142 280 L174 258 L206 266 L238 228 L270 238 L302 206 L334 214 L364 186 V290 H142Z" fill="url(#area)"/>
+<path d="M142 280 L174 258 L206 266 L238 228 L270 238 L302 206 L334 214 L364 186" fill="none" stroke="#FF6A13" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="364" cy="186" r="4" fill="#FF6A13"/><circle cx="364" cy="186" r="9" fill="#FF6A13" fill-opacity=".25"/>
+<!-- agent graph -->
+<rect x="390" y="142" width="152" height="160" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
+<text x="404" y="164" font-size="10" font-weight="600" fill="#fff">Agent map</text>
+<g stroke="#FF6A13" stroke-opacity=".45" stroke-width="1.5"><path d="M466 230 L420 196 M466 230 L512 196 M466 230 L420 270 M466 230 L512 270 M420 196 L512 196"/></g>
+<circle cx="466" cy="230" r="22" fill="url(#node)"/><circle cx="466" cy="230" r="9" fill="#FF6A13"/>
+<g fill="#121212" stroke="#FF6A13" stroke-width="2"><circle cx="420" cy="196" r="6"/><circle cx="512" cy="196" r="6"/><circle cx="420" cy="270" r="6"/><circle cx="512" cy="270" r="6"/></g>
+<!-- table -->
+<rect x="128" y="316" width="414" height="128" rx="12" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
+<text x="142" y="338" font-size="10" font-weight="600" fill="#fff">Recent deployments</text>
+<g font-size="10">
+<text x="142" y="366" fill="#fff" font-family="monospace">support-triage</text><text x="300" y="366" fill="#fff" fill-opacity=".6">v2.4.0</text><rect x="440" y="354" width="86" height="18" rx="9" fill="#22C55E" fill-opacity=".18"/><text x="483" y="367" fill="#86efac" text-anchor="middle">Production</text>
+<path d="M142 378H528" stroke="#fff" stroke-opacity=".07"/>
+<text x="142" y="398" fill="#fff" font-family="monospace">research-digest</text><text x="300" y="398" fill="#fff" fill-opacity=".6">v1.2.1</text><rect x="440" y="386" width="86" height="18" rx="9" fill="#f59e0b" fill-opacity=".18"/><text x="483" y="399" fill="#fcd34d" text-anchor="middle">Staging</text>
+<path d="M142 410H528" stroke="#fff" stroke-opacity=".07"/>
+<text x="142" y="430" fill="#fff" font-family="monospace">code-reviewer</text><text x="300" y="430" fill="#fff" fill-opacity=".6">v0.9.0</text><rect x="440" y="418" width="86" height="18" rx="9" fill="#a78bfa" fill-opacity=".18"/><text x="483" y="431" fill="#c4b5fd" text-anchor="middle">Testing</text>
+</g>
+</svg>

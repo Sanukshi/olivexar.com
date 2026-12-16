@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g1" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#FF6A13" stop-opacity=".55"/><stop offset="1" stop-color="#FF6A13" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="8%" cy="95%" r="50%"><stop offset="0" stop-color="#FF8A45" stop-opacity=".35"/><stop offset="1" stop-color="#FF8A45" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+    <radialGradient id="node"><stop offset="0" stop-color="#FFB27A"/><stop offset="1" stop-color="#FF6A13"/></radialGradient>
+  </defs>
+  <rect width="1600" height="700" fill="#121212"/>
+  <rect width="1600" height="700" fill="url(#grid)"/>
+  <rect width="1600" height="700" fill="url(#g1)"/>
+  <rect width="1600" height="700" fill="url(#g2)"/>
+  <g fill="none" stroke="#FF6A13" stroke-opacity=".35" stroke-width="1.5">
+    <path d="M90 560 L260 430 L430 520 L250 640"/>
+    <path d="M260 430 L330 260 L160 170"/>
+    <path d="M1180 120 L1340 230 L1500 140 L1460 330 L1340 230"/>
+    <path d="M1460 330 L1300 470 L1480 590"/>
+    <path d="M1180 120 L1060 60"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="4 8" stroke-width="1.2">
+    <path d="M430 520 C 700 640, 900 640, 1300 470"/>
+    <path d="M330 260 C 600 120, 900 100, 1180 120"/>
+  </g>
+  <g fill="url(#node)">
+    <circle cx="90" cy="560" r="5"/><circle cx="260" cy="430" r="8"/><circle cx="430" cy="520" r="5"/>
+    <circle cx="250" cy="640" r="4"/><circle cx="330" cy="260" r="6"/><circle cx="160" cy="170" r="4"/>
+    <circle cx="1180" cy="120" r="6"/><circle cx="1340" cy="230" r="9"/><circle cx="1500" cy="140" r="4"/>
+    <circle cx="1460" cy="330" r="6"/><circle cx="1300" cy="470" r="7"/><circle cx="1480" cy="590" r="4"/><circle cx="1060" cy="60" r="4"/>
+  </g>
+  <g fill="none" stroke="#FF6A13" stroke-opacity=".25">
+    <circle cx="260" cy="430" r="22"/><circle cx="1340" cy="230" r="26"/><circle cx="1340" cy="230" r="48" stroke-opacity=".1"/><circle cx="1300" cy="470" r="20"/>
+  </g>
+  <g fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".1">
+    <rect x="70" y="60" width="180" height="70" rx="12"/><rect x="1330" y="560" width="200" height="80" rx="12" transform="translate(-40 -440)"/>
+  </g>
+  <g fill="#fff" fill-opacity=".18">
+    <rect x="90" y="80" width="80" height="8" rx="4"/><rect x="90" y="100" width="130" height="6" rx="3" fill-opacity=".1"/>
+    <rect x="1310" y="140" width="0" height="0"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161616"/><stop offset="1" stop-color="#2a1608"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<rect x="24" y="30" width="260" height="240" rx="14" fill="#0d0d0d" stroke="#fff" stroke-opacity=".1"/>
+<path d="M38 30H270A14 14 0 0 1 284 44V60H24V44A14 14 0 0 1 38 30Z" fill="#1f1f1f"/><circle cx="42" cy="45" r="4" fill="#fff" fill-opacity=".2"/><circle cx="56" cy="45" r="4" fill="#fff" fill-opacity=".2"/><circle cx="70" cy="45" r="4" fill="#FF6A13"/>
+<text x="92" y="49" font-family="monospace" font-size="11" fill="#fff" fill-opacity=".7">agent.config.yaml</text>
+<g font-family="monospace" font-size="11">
+<text x="36" y="86" fill="#fff" fill-opacity=".35">1</text><text x="54" y="86" fill="#FF8A45">model_ref:</text><text x="130" y="86" fill="#fff">reasoning-a</text>
+<text x="36" y="108" fill="#fff" fill-opacity=".35">2</text><text x="54" y="108" fill="#FF8A45">prompt:</text><text x="110" y="108" fill="#fff" fill-opacity=".8">v13.md</text>
+<rect x="30" y="118" width="250" height="20" fill="#ef4444" fill-opacity=".15"/><text x="36" y="132" fill="#fca5a5">-  temperature: 0.7</text>
+<rect x="30" y="140" width="250" height="20" fill="#22C55E" fill-opacity=".15"/><text x="36" y="154" fill="#86efac">+  temperature: 0.3</text>
+<text x="36" y="182" fill="#fff" fill-opacity=".35">5</text><text x="54" y="182" fill="#FF8A45">tools:</text>
+<text x="36" y="204" fill="#fff" fill-opacity=".35">6</text><text x="70" y="204" fill="#fff">- kb-lookup</text>
+<rect x="30" y="214" width="250" height="20" fill="#22C55E" fill-opacity=".15"/><text x="36" y="228" fill="#86efac">+    - ticket-search</text></g>
+<g font-family="Inter,Arial" font-size="11" font-weight="700" text-anchor="middle">
+<rect x="300" y="70" width="80" height="28" rx="14" fill="#fff" fill-opacity=".1"/><text x="340" y="88" fill="#fff">v12</text>
+<path d="M340 98V114" stroke="#FF6A13" stroke-width="2"/>
+<rect x="300" y="114" width="80" height="28" rx="14" fill="#FF6A13"/><text x="340" y="132" fill="#121212">v13</text>
+<text x="340" y="164" font-size="9" font-weight="400" fill="#fff" fill-opacity=".6">approved</text></g></svg>
