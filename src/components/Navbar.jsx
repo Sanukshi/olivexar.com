@@ -96,7 +96,7 @@ export default function Navbar() {
           ))}
         </ul>
         <div className="flex items-center gap-4">
-          <Link to="/contact#demo" className="btn-outline-light hidden sm:inline-flex">Oliver X.1</Link>
+          <Link to="/product" className="btn-outline-light hidden sm:inline-flex">Explore Product</Link>
           <button
             ref={toggleRef}
             type="button"
@@ -121,7 +121,7 @@ export default function Navbar() {
               </NavLink>
             </li>
           ))}
-          <li className="pt-5"><Link to="/contact#demo" className="btn-primary w-full">Oliver X.1</Link></li>
+          <li className="pt-5"><Link to="/product" className="btn-primary w-full">Explore Product</Link></li>
         </ul>
       </div>
     </header>

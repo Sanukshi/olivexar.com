@@ -12,6 +12,7 @@ import About from './pages/About';
 import TestimonialsPage from './pages/TestimonialsPage';
 import Faq from './pages/Faq';
 import Legal from './pages/Legal';
+import Product from './pages/Product';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -34,6 +35,7 @@ export default function App() {
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/product" element={<Product />} />
           <Route path="/platform" element={<Platform />} />
           <Route path="/architecture" element={<Architecture />} />
           <Route path="/pricing" element={<Pricing />} />
